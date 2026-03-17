@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Only For You Komal ❤️</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+text-align:center;
+overflow:hidden;
+}
+
+.page{
+display:none;
+height:100vh;
+padding:40px;
+color:white;
+}
+
+.active{
+display:block;
+}
+
+h1{
+font-size:50px;
+}
+
+p{
+font-size:22px;
+max-width:700px;
+margin:auto;
+line-height:1.6;
+}
+
+button{
+margin-top:40px;
+padding:15px 40px;
+font-size:20px;
+border:none;
+border-radius:30px;
+background:white;
+color:#ff4b6e;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+
+.heart{
+font-size:80px;
+animation:beat 1s infinite;
+}
+
+@keyframes beat{
+0%{transform:scale(1)}
+50%{transform:scale(1.2)}
+100%{transform:scale(1)}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="page active">
+<h1>Hi Komal ❤️</h1>
+<p>
+Agar tum ye website dekh rahi ho...  
+toh samajh jao ki koi pagal ladka abhi bhi tumse pyaar karta hai.  
+Haan wahi… jo tumhe **bby, babu, jaan, cutie** bolta tha.
+</p>
+<button onclick="nextPage()">Next</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page">
+<h1>Bby ❤️</h1>
+<p>
+Tum kisi aur se pyaar karne lagi ho shayad…  
+par ek baat sach hai…  
+
+Mera **"bby"** bolna fake nahi tha.  
+Usme meri duniya thi.
+</p>
+<button onclick="nextPage()">Next</button>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page">
+<h1>Babu 🥺</h1>
+<p>
+Babu yaad hai?  
+jab tum gussa hoti thi aur main bolta tha  
+
+"acha sorry babu mat gussa ho"  
+
+aur tum 5 minute me pighal jaati thi.
+</p>
+<button onclick="nextPage()">Next</button>
+</div>
+
+<!-- PAGE 4 -->
+<div class="page">
+<h1>Jaan ❤️</h1>
+<p>
+Sach bolu Komal...  
+
+Aaj bhi phone uthata hu  
+toh lagta hai tumhara message hoga  
+
+"Jaan kya kar rahe ho?"
+</p>
+<button onclick="nextPage()">Next</button>
+</div>
+
+<!-- PAGE 5 -->
+<div class="page">
+<h1>Truth</h1>
+<p>
+Ho sakta hai tum kisi aur ko pyaar karti ho…  
+
+Main tumhe rok nahi sakta.  
+Par ek cheez zaroor bata sakta hu.  
+
+**Maine tumse sach me pyaar kiya tha.**
+</p>
+<button onclick="nextPage()">Next</button>
+</div>
+
+<!-- PAGE 6 -->
+<div class="page">
+<h1>Still ❤️</h1>
+<div class="heart">❤️</div>
+<p>
+Log badal jaate hain…  
+Feelings bhi badal jaati hain…  
+
+Par kuch log hote hain  
+jo bas **pyaar karte reh jaate hain.**
+</p>
+<button onclick="nextPage()">Last Page</button>
+</div>
+
+<!-- PAGE 7 -->
+<div class="page">
+<h1>Just One Thing</h1>
+<p>
+Agar kabhi life me koi tumse puche  
+ki kisi ne tumhe **sach me pyaar kiya tha kya?**
+
+toh ek baar mera naam yaad kar lena.
+</p>
+
+<h2 style="margin-top:60px">Directed By Aryan 🎬</h2>
+</div>
+
+<script>
+
+let current=0;
+let pages=document.querySelectorAll(".page");
+
+function nextPage(){
+pages[current].classList.remove("active");
+current++;
+
+if(current<pages.length){
+pages[current].classList.add("active");
+}
+}
+
+</script>
+
+</body>
+</html>
